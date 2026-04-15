@@ -1,0 +1,185 @@
+{
+  "profile": {
+    "name": "NGUYEN HUY TRUONG",
+    "title": "Software Engineer | Game Development",
+    "location": "Ha Noi, Vietnam",
+    "summary": "Software engineer with 4 years of experience in game development and 3 years of C++ experience, focusing on gameplay systems, online game features, and real-time multiplayer experiences. Experienced in building and operating live game systems, improving stability, and collaborating with cross-functional teams to deliver better game quality. Passionate about building FPS games and delivering engaging player experiences."
+  },
+  "contacts": {
+    "email": "nguyenhuytruong9112k@gmail.com",
+    "phone": "+84 0853385374",
+    "github": "https://github.com/FCBTruong"
+  },
+  "links": {
+    "portfolio": "https://fcbtruong.github.io/my-portfolio",
+    "github": "https://github.com/FCBTruong"
+  },
+  "skills": [
+    "C++",
+    "Python",
+    "C#",
+    ".NET Core",
+    "FastAPI",
+    "WebSocket",
+    "TCP/UDP",
+    "REST APIs",
+    "Unreal Engine 5",
+    "Cocos",
+    "Godot",
+    "Unity",
+    "PostgreSQL",
+    "MongoDB",
+    "SQL",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "Jenkins",
+    "Argo CD",
+    "Airflow"
+  ],
+  "skill_highlights": {
+    "cpp_experience": "3 years"
+  },
+  "game_favorites": [
+    {
+      "name": "Arena of Valor",
+      "playtime": "3000 hours"
+    },
+    {
+      "name": "Valorant"
+    },
+    {
+      "name": "Counter-Strike"
+    },
+    {
+      "name": "PUBG"
+    }
+  ],
+  "experience": [
+    {
+      "company": "NowStart",
+      "role": "Self Development",
+      "location": "Ha Noi, Vietnam",
+      "period": "Nov 2025 - Present",
+      "highlights": [
+        "Focused on personal growth through building projects, deepening Unreal Engine 5 skills, improving English communication, and sharpening system thinking.",
+        "Built personal game projects to practice end-to-end architecture and execution.",
+        "Improved Unreal Engine 5 proficiency through regular prototyping and technical experimentation.",
+        "Researched AI tools and applied them to optimize workflows and automate repetitive tasks.",
+        "Improved English communication for technical discussions and documentation.",
+        "Strengthened system thinking by designing scalable gameplay and backend flows."
+      ]
+    },
+    {
+      "company": "VIET NAM DIGITAL TECHNOLOGY AND INVESTMENT JOINT STOCK COMPANY",
+      "role": "Backend Developer III",
+      "location": "Ha Noi, Vietnam",
+      "period": "Oct 2024 - Oct 2025",
+      "highlights": [
+        "Built scalable backend and data platforms providing shared services for multiple teams.",
+        "Designed and operated reliable distributed systems with FastAPI, PostgreSQL, Docker, and Kubernetes.",
+        "Developed large-scale ETL workflows and Airflow-based data pipelines.",
+        "Improved delivery efficiency through CI/CD, automation, and production workflow optimization.",
+        "Mentored engineers and led backend/platform development from design to production."
+      ]
+    },
+    {
+      "company": "VNG - ZingPlay Studios",
+      "role": "Software Engineer",
+      "location": "Ha Noi, Vietnam",
+      "period": "Nov 2020 - Sep 2024",
+      "website": "https://www.vng.com.vn/",
+      "highlights": [
+        "Built and maintained core gameplay, UI, and online systems for large-scale titles.",
+        "Developed metagame features, including events, shop flows, and payment-related features.",
+        "Collaborated with artists, designers, PMs, and engineers to brainstorm, develop, and deliver game features.",
+        "Integrated third-party services such as Firebase, CDN, SDKs, and log tracking tools.",
+        "Debugged production issues, fixed bugs, refactored code, and built tools to support live game operations.",
+        "Analyzed player behavior to improve gameplay, UI, and overall player experience.",
+        "Reduced recurring client crashes by 25% through production debugging and root-cause fixes."
+      ]
+    },
+    {
+      "company": "Early Start - Monkey Junior",
+      "role": "Intern",
+      "location": "Ha Noi, Vietnam",
+      "period": "Aug 2020 - Nov 2020",
+      "highlights": [
+        "Developed puzzle game features and gameplay mechanics using Unity.",
+        "Optimized game performance, responsiveness, and user experience.",
+        "Participated in the full development cycle from feature design to deployment."
+      ]
+    },
+    {
+      "company": "Onesoft - Monster Studio",
+      "role": "Intern",
+      "location": "Ha Noi, Vietnam",
+      "period": "May 2020 - Aug 2020",
+      "highlights": [
+        "Developed puzzle game projects using Unity game engine.",
+        "Implemented core game mechanics and gameplay systems.",
+        "Collaborated with team on game design and prototyping."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "University of Engineering and Technology (Vietnam National University)",
+      "degree": "Bachelor",
+      "major": "Software Engineering",
+      "location": "Ha Noi, Vietnam",
+      "period": "Aug 2018 - Dec 2023"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Multiplayer Shooting Game",
+      "period": "Oct 2025 - Mar 2026",
+      "description": "Built a multiplayer FPS prototype with server-authoritative architecture and dedicated server deployment.",
+      "highlights": [
+        "Developed a backend match service to manage player sessions and online match flow.",
+        "Integrated Amazon GameLift and AWS-hosted services for session orchestration and match server provisioning."
+      ],
+      "stack": [
+        "Unreal Engine 5",
+        "C++",
+        "C#",
+        ".NET Core",
+        "AWS"
+      ],
+      "repository": "https://github.com/FCBTruong/fps-zombie-multiplayer/"
+    },
+    {
+      "name": "Turn-based Multiplayer Card Game",
+      "period": "Dec 2024 - Jun 2025",
+      "description": "Built an online turn-based card game with multiplayer synchronization, match flow, and client-server gameplay logic.",
+      "highlights": [
+        "Developed server-side networking in C++ with Asio for concurrent real-time communication.",
+        "Used Protocol Buffers to optimize messaging.",
+        "Integrated payment flows including PayPal, Google Pay, and Apple Pay for in-game monetization."
+      ],
+      "stack": [
+        "Godot",
+        "C++",
+        "Python",
+        "Docker"
+      ],
+      "repository": "https://github.com/FCBTruong/tressette"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "IELTS 7.5",
+      "issuer": "British Council",
+      "year": "2025"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Third Prize Chess Province",
+      "location": "Nghe An, Vietnam",
+      "year": "2018"
+    }
+  ],
+  "quote": "Every small step shapes something great"
+}

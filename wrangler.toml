@@ -1,0 +1,12 @@
+name = "openrouter-backend"
+main = "src/worker.mjs"
+compatibility_date = "2026-04-15"
+
+[vars]
+OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
+PORTFOLIO_MODEL = "openai/gpt-4o-mini"
+PORTFOLIO_FALLBACK_MODELS = "meta-llama/llama-3.1-8b-instruct,qwen/qwen-2.5-7b-instruct,mistralai/mistral-7b-instruct"
+PORTFOLIO_DATA_JSON = ""
+ALLOWED_ORIGINS = "*"
+OPENROUTER_HTTP_REFERER = ""
+OPENROUTER_X_TITLE = ""
